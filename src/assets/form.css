@@ -1,0 +1,31 @@
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+}
+
+.form-control {
+    width: 100%;
+}
+
+.form-check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-check-input {
+    margin: 0;
+}
+
+.error-feedback {
+    color: red;
+    font-size: 0.875rem;
+}
+
+button {
+    margin-right: 5px;
+}
